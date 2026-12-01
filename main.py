@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""One Pack, One Seriously Upgraded Bowl — miso-butter chilli-crisp noodles.
+"""One Pack, One Seriously Upgraded Bowl — smoky tomato-gochujang butter noodles.
 
 Writes the complete upgraded recipe for a single pack of instant noodles
 to entry.txt. Python 3 stdlib only, no network, no randomness, fully
@@ -7,19 +7,19 @@ deterministic: the same text is written on every run.
 """
 import os
 
-RECIPE = """Miso-Butter Chilli-Crisp Noodles — one pack.
+RECIPE = """Smoky Tomato-Gochujang Noodles.
 
-Broth boost: 1 tsp white miso, 1 tsp soy, 1 tsp rice vinegar, 1/2 tsp sugar, 1 tsp sesame oil, 300 ml water, plus seasoning.
-Protein: 80 g pork belly (or 100 g firm tofu).
-Vegetables: 60 g cabbage, 40 g spring onion, 30 g carrot.
+Broth boost: 1 tbsp tomato paste, 1 tbsp gochujang, 15 g butter, 1 tsp soy, 1/2 tsp honey, 1 clove garlic, 300 ml water, seasoning.
+Protein: 100 g chicken thigh, sliced thin (or halloumi).
+Vegetables: 60 g mushrooms, 40 g spinach, 30 g spring onion.
 Egg: 1 large egg.
-Toppings: 1 tbsp chilli crisp, 1 tsp sesame, 1 tsp butter.
+Toppings: 1 tsp sesame, 1 tsp crispy garlic, chilli.
 
-1. Boil 300 ml water on high; whisk in miso, soy, vinegar, sugar, seasoning. 2. Add noodles and pork; cook 3 min on medium-high. 3. Add cabbage and carrot; cook 1 min. 4. Crack in the egg, cover, 1 min on low till white sets, yolk runny. 5. Bowl noodles, pour over broth, top with spring onion, chilli crisp, sesame, butter; rest 1 min.
+1. Melt butter on medium; fry paste and gochujang 1 min. 2. Add garlic, soy, honey, water, seasoning; boil on high. 3. Add noodles and chicken; cook 3 min on medium-high. 4. Add mushrooms, 1 min; spinach 30 sec till wilted. 5. Crack in egg, cover, 1 min on low; white set, yolk runny. 6. Bowl noodles, ladle broth over, top with spring onion, sesame, garlic, chilli.
 
-Variations: (1) Sesame-peanut: peanut butter for miso, lime juice. (2) Green garden: tofu for pork, 50 g peas, spinach.
+Variations: (1) Creamy: 2 tbsp cream in with the butter. (2) Veggie: halloumi, 50 g sweetcorn, paprika.
 
-Tips: (1) Only 300 ml water keeps broth rich. (2) Cook noodles 1 min short of pack time; they finish in the broth. (3) Toppings last, eat at once, so nothing goes soggy.
+Tips: (1) Fry paste till brick-red for depth. (2) 300 ml water only — broth stays glossy. (3) Noodles 1 min short of pack time; they finish in it.
 """
 
 
